@@ -1,0 +1,5 @@
+if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
+  add_training_example(T45 examples/write_all_pipe.cpp)
+  add_training_example(T45 examples/nonblocking_read.cpp)
+  add_training_example(T45 solutions/write_all.cpp)
+endif()

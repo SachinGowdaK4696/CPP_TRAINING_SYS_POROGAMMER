@@ -1,0 +1,3 @@
+add_training_example(T01 examples/types_control_flow.cpp)
+add_training_example(T01 examples/functions_arrays_storage.cpp)
+add_training_example(T01 solutions/classify_storage.cpp)

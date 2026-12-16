@@ -1,0 +1,5 @@
+if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
+  add_training_example(T44 examples/fork_exec.cpp)
+  add_training_example(T44 examples/cloexec_dup.cpp)
+  add_training_example(T44 solutions/exec_child.cpp)
+endif()

@@ -1,0 +1,5 @@
+if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
+  add_training_example(T35 examples/pipe_epoll.cpp)
+  add_training_example(T35 examples/mmap_timer_signal.cpp)
+  add_training_example(T35 solutions/fork_pipe.cpp)
+endif()

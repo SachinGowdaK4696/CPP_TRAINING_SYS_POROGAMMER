@@ -1,0 +1,8 @@
+add_training_example(T28 examples/spsc_ring.cpp)
+target_link_libraries(T28_examples_spsc_ring PRIVATE training_threads)
+
+add_training_example(T28 examples/false_sharing_layout.cpp)
+target_link_libraries(T28_examples_false_sharing_layout PRIVATE training_threads)
+
+add_training_example(T28 solutions/bounded_drop_queue.cpp)
+target_link_libraries(T28_solutions_bounded_drop_queue PRIVATE training_threads)

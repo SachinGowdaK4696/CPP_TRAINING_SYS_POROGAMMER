@@ -1,0 +1,7 @@
+if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
+  add_training_example(T46 examples/unix_socket.cpp)
+  add_training_example(T46 examples/shared_publish.cpp)
+  add_training_example(T46 examples/process_mutex.cpp)
+  target_link_libraries(T46_examples_process_mutex PRIVATE training_threads)
+  add_training_example(T46 solutions/wait_for_publish.cpp)
+endif()

@@ -1,0 +1,8 @@
+add_training_example(T26 examples/promise_and_async.cpp)
+target_link_libraries(T26_examples_promise_and_async PRIVATE training_threads)
+
+add_training_example(T26 examples/once_and_local.cpp)
+target_link_libraries(T26_examples_once_and_local PRIVATE training_threads)
+
+add_training_example(T26 solutions/packaged_pool.cpp)
+target_link_libraries(T26_solutions_packaged_pool PRIVATE training_threads)

@@ -1,0 +1,8 @@
+add_training_example(T25 examples/mutex_workers.cpp)
+target_link_libraries(T25_examples_mutex_workers PRIVATE training_threads)
+
+add_training_example(T25 examples/condition_queue.cpp)
+target_link_libraries(T25_examples_condition_queue PRIVATE training_threads)
+
+add_training_example(T25 solutions/scoped_transfer.cpp)
+target_link_libraries(T25_solutions_scoped_transfer PRIVATE training_threads)

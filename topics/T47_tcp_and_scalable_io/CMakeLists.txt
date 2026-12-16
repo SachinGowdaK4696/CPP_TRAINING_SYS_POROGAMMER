@@ -1,0 +1,5 @@
+if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
+  add_training_example(T47 examples/tcp_echo.cpp)
+  target_link_libraries(T47_examples_tcp_echo PRIVATE training_threads)
+  add_training_example(T47 solutions/framed_write.cpp)
+endif()

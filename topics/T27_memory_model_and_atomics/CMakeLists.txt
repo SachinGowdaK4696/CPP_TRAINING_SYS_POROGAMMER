@@ -1,0 +1,8 @@
+add_training_example(T27 examples/relaxed_counter.cpp)
+target_link_libraries(T27_examples_relaxed_counter PRIVATE training_threads)
+
+add_training_example(T27 examples/release_acquire.cpp)
+target_link_libraries(T27_examples_release_acquire PRIVATE training_threads)
+
+add_training_example(T27 solutions/compare_exchange.cpp)
+target_link_libraries(T27_solutions_compare_exchange PRIVATE training_threads)

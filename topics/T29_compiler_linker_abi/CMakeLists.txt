@@ -1,0 +1,2 @@
+add_training_example(T29 examples/virtual_and_c_linkage.cpp)
+add_training_example(T29 solutions/extern_c_boundary.cpp)

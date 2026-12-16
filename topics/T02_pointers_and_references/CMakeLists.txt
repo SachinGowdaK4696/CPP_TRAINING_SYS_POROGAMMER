@@ -1,0 +1,3 @@
+add_training_example(T02 examples/pointers_const_decay.cpp)
+add_training_example(T02 examples/references_and_functions.cpp)
+add_training_example(T02 solutions/borrow_without_dangling.cpp)

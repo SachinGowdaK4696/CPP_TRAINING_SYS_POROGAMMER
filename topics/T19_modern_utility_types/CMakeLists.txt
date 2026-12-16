@@ -1,0 +1,5 @@
+add_training_example(T19 examples/optional_variant_view.cpp)
+add_training_example(T19 examples/filesystem_path.cpp)
+target_link_libraries(T19_examples_filesystem_path PRIVATE training_filesystem)
+
+add_training_example(T19 solutions/visit_reading.cpp)

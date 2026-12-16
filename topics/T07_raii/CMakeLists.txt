@@ -1,0 +1,6 @@
+add_training_example(T07 examples/owning_handle.cpp)
+add_training_example(T07 examples/borrowed_view.cpp)
+target_link_libraries(T07_examples_owning_handle PRIVATE training_threads)
+
+add_training_example(T07 solutions/scoped_lock_count.cpp)
+target_link_libraries(T07_solutions_scoped_lock_count PRIVATE training_threads)

@@ -1,0 +1,4 @@
+add_training_example(T50 examples/bounded_logger.cpp)
+target_link_libraries(T50_examples_bounded_logger PRIVATE training_threads)
+add_training_example(T50 solutions/bounded_submit.cpp)
+target_link_libraries(T50_solutions_bounded_submit PRIVATE training_threads)
